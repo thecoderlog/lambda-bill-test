@@ -1,0 +1,220 @@
+{
+ "root_group": {
+  "id": "d41d8cd98f00b204e9800998ecf8427e",
+  "groups": [],
+  "checks": [
+   {
+    "name": "shop ok",
+    "path": "::shop ok",
+    "id": "41bc5bd647933b4749f083e023bdf250",
+    "passes": 11730,
+    "fails": 0
+   }
+  ],
+  "name": "",
+  "path": ""
+ },
+ "options": {
+  "noColor": false,
+  "summaryTrendStats": [
+   "avg",
+   "med",
+   "p(95)",
+   "p(99)",
+   "max",
+   "count"
+  ],
+  "summaryTimeUnit": ""
+ },
+ "state": {
+  "isStdOutTTY": false,
+  "isStdErrTTY": false,
+  "testRunDurationMs": 600349.31
+ },
+ "metrics": {
+  "http_req_connecting": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "count": 11730,
+    "avg": 2.695107757885762,
+    "med": 0,
+    "p(95)": 0,
+    "p(99)": 0,
+    "max": 642.563
+   }
+  },
+  "http_req_receiving": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "avg": 14.960755583972709,
+    "med": 0.224,
+    "p(95)": 1.037099999999999,
+    "p(99)": 785.2295799999998,
+    "max": 1471.845,
+    "count": 11730
+   }
+  },
+  "iteration_duration": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "avg": 326.21406616027286,
+    "med": 311.643541,
+    "p(95)": 378.63125639999976,
+    "p(99)": 1161.8671658199999,
+    "max": 1819.169375,
+    "count": 11730
+   }
+  },
+  "http_reqs": {
+   "type": "counter",
+   "contains": "default",
+   "values": {
+    "count": 11730,
+    "rate": 19.538624938204727
+   }
+  },
+  "http_req_waiting": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "p(95)": 348.8305,
+    "p(99)": 718.81814,
+    "max": 1631.111,
+    "count": 11730,
+    "avg": 304.19001261722065,
+    "med": 310.0645
+   }
+  },
+  "data_received": {
+   "contains": "data",
+   "values": {
+    "count": 16816455,
+    "rate": 28011.117394304994
+   },
+   "type": "counter"
+  },
+  "checks": {
+   "contains": "default",
+   "values": {
+    "rate": 1,
+    "passes": 11730,
+    "fails": 0
+   },
+   "type": "rate"
+  },
+  "http_req_sending": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "p(95)": 0.045,
+    "p(99)": 0.09470999999999989,
+    "max": 240.924,
+    "count": 11730,
+    "avg": 0.09995217391304187,
+    "med": 0.028
+   }
+  },
+  "http_req_duration{expected_response:true}": {
+   "values": {
+    "avg": 319.25072037510625,
+    "med": 310.6925,
+    "p(95)": 357.21639999999996,
+    "p(99)": 1150.64143,
+    "max": 1806.949,
+    "count": 11730
+   },
+   "type": "trend",
+   "contains": "time"
+  },
+  "http_req_tls_handshaking": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "p(99)": 0,
+    "max": 760.838,
+    "count": 11730,
+    "avg": 2.9117967604433086,
+    "med": 0,
+    "p(95)": 0
+   }
+  },
+  "http_req_failed": {
+   "values": {
+    "rate": 0,
+    "passes": 0,
+    "fails": 11730
+   },
+   "type": "rate",
+   "contains": "default"
+  },
+  "http_req_blocked": {
+   "type": "trend",
+   "contains": "time",
+   "values": {
+    "p(95)": 0.014,
+    "p(99)": 4.19304999999989,
+    "max": 1228.419,
+    "count": 11730,
+    "avg": 5.667877834611878,
+    "med": 0.008
+   }
+  },
+  "vus": {
+   "contains": "default",
+   "values": {
+    "value": 6,
+    "min": 2,
+    "max": 13
+   },
+   "type": "gauge"
+  },
+  "status_2xx": {
+   "type": "counter",
+   "contains": "default",
+   "values": {
+    "count": 11730,
+    "rate": 19.538624938204727
+   }
+  },
+  "vus_max": {
+   "type": "gauge",
+   "contains": "default",
+   "values": {
+    "value": 36,
+    "min": 36,
+    "max": 36
+   }
+  },
+  "data_sent": {
+   "values": {
+    "count": 2934529,
+    "rate": 4888.035933613383
+   },
+   "type": "counter",
+   "contains": "data"
+  },
+  "iterations": {
+   "type": "counter",
+   "contains": "default",
+   "values": {
+    "count": 11730,
+    "rate": 19.538624938204727
+   }
+  },
+  "http_req_duration": {
+   "values": {
+    "p(95)": 357.21639999999996,
+    "p(99)": 1150.64143,
+    "max": 1806.949,
+    "count": 11730,
+    "avg": 319.25072037510625,
+    "med": 310.6925
+   },
+   "type": "trend",
+   "contains": "time"
+  }
+ }
+}

@@ -1,0 +1,257 @@
+# Week 38 IAM setup for CloudShell (us-east-2). Paste all of it; it ends with LWF38 IAM DONE.
+ACCT=$(aws sts get-caller-identity --query Account --output text)
+mkdir -p ~/lwf38 && cd ~/lwf38
+cat > agent.json <<'JSON'
+{
+ "Version": "2012-10-17",
+ "Statement": [
+  {
+   "Sid": "LambdaFunctionsInOhio",
+   "Effect": "Allow",
+   "Action": "lambda:*",
+   "Resource": [
+    "arn:aws:lambda:us-east-2:ACCOUNT:function:lwf38-*",
+    "arn:aws:lambda:us-east-2:ACCOUNT:web-function/lwf38-*",
+    "arn:aws:lambda:us-east-2:ACCOUNT:web-function/lwf38-*/*"
+   ],
+   "Condition": {
+    "StringEquals": {
+     "aws:RequestedRegion": "us-east-2"
+    }
+   }
+  },
+  {
+   "Sid": "LambdaReadInOhio",
+   "Effect": "Allow",
+   "Action": [
+    "lambda:Get*",
+    "lambda:List*"
+   ],
+   "Resource": "*",
+   "Condition": {
+    "StringEquals": {
+     "aws:RequestedRegion": "us-east-2"
+    }
+   }
+  },
+  {
+   "Sid": "PassTheFunctionRole",
+   "Effect": "Allow",
+   "Action": [
+    "iam:PassRole",
+    "iam:GetRole"
+   ],
+   "Resource": "arn:aws:iam::ACCOUNT:role/lwf38-fn-role"
+  },
+  {
+   "Sid": "ShopTableInOhio",
+   "Effect": "Allow",
+   "Action": [
+    "dynamodb:CreateTable",
+    "dynamodb:DeleteTable",
+    "dynamodb:DescribeTable",
+    "dynamodb:TagResource",
+    "dynamodb:ListTagsOfResource",
+    "dynamodb:BatchWriteItem",
+    "dynamodb:PutItem",
+    "dynamodb:GetItem",
+    "dynamodb:UpdateItem",
+    "dynamodb:DeleteItem",
+    "dynamodb:Query",
+    "dynamodb:Scan",
+    "dynamodb:ConditionCheckItem"
+   ],
+   "Resource": [
+    "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*",
+    "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*/index/*"
+   ],
+   "Condition": {
+    "StringEquals": {
+     "aws:RequestedRegion": "us-east-2"
+    }
+   }
+  },
+  {
+   "Sid": "LogsOfTheTestInOhio",
+   "Effect": "Allow",
+   "Action": [
+    "logs:CreateLogGroup",
+    "logs:PutRetentionPolicy",
+    "logs:DeleteLogGroup",
+    "logs:DescribeLogStreams",
+    "logs:FilterLogEvents",
+    "logs:GetLogEvents",
+    "logs:StartQuery",
+    "logs:TagResource",
+    "logs:TagLogGroup",
+    "logs:ListTagsForResource",
+    "logs:ListTagsLogGroup"
+   ],
+   "Resource": [
+    "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/lwf38-*",
+    "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/lwf38-*:*",
+    "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/web/lwf38-*",
+    "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/web/lwf38-*:*"
+   ]
+  },
+  {
+   "Sid": "LogsReadAnywhereInOhio",
+   "Effect": "Allow",
+   "Action": [
+    "logs:DescribeLogGroups",
+    "logs:GetQueryResults",
+    "logs:StopQuery",
+    "logs:DescribeQueries"
+   ],
+   "Resource": "*",
+   "Condition": {
+    "StringEquals": {
+     "aws:RequestedRegion": "us-east-2"
+    }
+   }
+  },
+  {
+   "Sid": "CodeBucket",
+   "Effect": "Allow",
+   "Action": [
+    "s3:CreateBucket",
+    "s3:DeleteBucket",
+    "s3:PutBucketVersioning",
+    "s3:GetBucketVersioning",
+    "s3:PutBucketPolicy",
+    "s3:GetBucketPolicy",
+    "s3:DeleteBucketPolicy",
+    "s3:PutBucketTagging",
+    "s3:GetBucketTagging",
+    "s3:PutBucketPublicAccessBlock",
+    "s3:GetBucketPublicAccessBlock",
+    "s3:GetBucketLocation",
+    "s3:ListBucket",
+    "s3:ListBucketVersions",
+    "s3:PutObject",
+    "s3:GetObject",
+    "s3:GetObjectVersion",
+    "s3:DeleteObject",
+    "s3:DeleteObjectVersion"
+   ],
+   "Resource": [
+    "arn:aws:s3:::lwf38-code-*",
+    "arn:aws:s3:::lwf38-code-*/*"
+   ]
+  },
+  {
+   "Sid": "ReadTheCostExport",
+   "Effect": "Allow",
+   "Action": [
+    "s3:ListBucket",
+    "s3:GetObject",
+    "s3:GetBucketLocation"
+   ],
+   "Resource": [
+    "arn:aws:s3:::lwf38-cur-*",
+    "arn:aws:s3:::lwf38-cur-*/*"
+   ]
+  },
+  {
+   "Sid": "ReadOnlyLookups",
+   "Effect": "Allow",
+   "Action": [
+    "s3:ListAllMyBuckets",
+    "cloudwatch:GetMetricData",
+    "cloudwatch:GetMetricStatistics",
+    "cloudwatch:ListMetrics",
+    "servicequotas:GetServiceQuota",
+    "servicequotas:ListServiceQuotas",
+    "servicequotas:GetAWSDefaultServiceQuota",
+    "ce:GetCostAndUsage",
+    "ce:GetDimensionValues",
+    "sts:GetCallerIdentity",
+    "iam:GetUser"
+   ],
+   "Resource": "*"
+  },
+  {
+   "Sid": "NeverDeleteTheCostExport",
+   "Effect": "Deny",
+   "Action": [
+    "s3:DeleteBucket",
+    "s3:DeleteObject",
+    "s3:DeleteObjectVersion",
+    "s3:PutBucketPolicy",
+    "s3:DeleteBucketPolicy",
+    "s3:PutObject"
+   ],
+   "Resource": [
+    "arn:aws:s3:::lwf38-cur-*",
+    "arn:aws:s3:::lwf38-cur-*/*"
+   ]
+  }
+ ]
+}
+JSON
+cat > trust.json <<'JSON'
+{
+ "Version": "2012-10-17",
+ "Statement": [
+  {
+   "Effect": "Allow",
+   "Principal": {
+    "Service": "lambda.amazonaws.com"
+   },
+   "Action": "sts:AssumeRole"
+  }
+ ]
+}
+JSON
+cat > fn.json <<'JSON'
+{
+ "Version": "2012-10-17",
+ "Statement": [
+  {
+   "Sid": "WriteOwnLogs",
+   "Effect": "Allow",
+   "Action": [
+    "logs:CreateLogGroup",
+    "logs:CreateLogStream",
+    "logs:PutLogEvents"
+   ],
+   "Resource": [
+    "arn:aws:logs:*:ACCOUNT:log-group:/aws/lambda/lwf38-*",
+    "arn:aws:logs:*:ACCOUNT:log-group:/aws/lambda/lwf38-*:*",
+    "arn:aws:logs:*:ACCOUNT:log-group:/aws/lambda/web/lwf38-*",
+    "arn:aws:logs:*:ACCOUNT:log-group:/aws/lambda/web/lwf38-*:*"
+   ]
+  },
+  {
+   "Sid": "ShopTable",
+   "Effect": "Allow",
+   "Action": [
+    "dynamodb:GetItem",
+    "dynamodb:BatchGetItem",
+    "dynamodb:Query",
+    "dynamodb:PutItem",
+    "dynamodb:UpdateItem",
+    "dynamodb:DeleteItem",
+    "dynamodb:ConditionCheckItem"
+   ],
+   "Resource": [
+    "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*",
+    "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*/index/*"
+   ]
+  }
+ ]
+}
+JSON
+sed -i "s/ACCOUNT/$ACCT/g" agent.json fn.json
+aws iam create-policy --policy-name lwf38-agent --policy-document file://agent.json \
+  --tags Key=video,Value=w38 --query Policy.Arn --output text 2>&1 | sed 's/^/created policy /'
+aws iam create-role --role-name lwf38-fn-role --assume-role-policy-document file://trust.json \
+  --tags Key=video,Value=w38 --query Role.RoleName --output text 2>&1 | sed 's/^/created role /'
+aws iam put-role-policy --role-name lwf38-fn-role --policy-name lwf38-fn --policy-document file://fn.json \
+  && echo "updated role lwf38-fn-role inline policy lwf38-fn"
+aws iam create-user --user-name lwf38-agent --tags Key=video,Value=w38 --query User.UserName --output text 2>&1 \
+  | sed 's/^/created user /'
+aws iam attach-user-policy --user-name lwf38-agent --policy-arn "arn:aws:iam::$ACCT:policy/lwf38-agent" \
+  && echo "user lwf38-agent has policy lwf38-agent"
+echo "--- no access key made here: make it in the IAM console (Download .csv file)"
+echo LWF38 IAM DONE

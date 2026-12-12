@@ -1,0 +1,40 @@
+{
+ "side": "web",
+ "rounds": [
+  {
+   "round": 1,
+   "wall_s": 211.4,
+   "turns": 22,
+   "list_usd": 0.8818177999999999,
+   "usage": {
+    "input_tokens": 30,
+    "cache_creation_input_tokens": 35813,
+    "cache_read_input_tokens": 477969,
+    "output_tokens": 24980,
+    "output_tokens_details": {
+     "thinking_tokens": 4478
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 35813,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "passed": true,
+   "failed": [],
+   "zip_sha256": "e5196c67dc56dd7b19d52e7589ad18d9df3608852d08c300554e4487f9a306f8",
+   "checks": "22/22"
+  }
+ ],
+ "session": "b9223c35-c871-4f77-8b85-9dca43896765",
+ "folder": "/private/tmp/w38/build/web",
+ "passed": true
+}

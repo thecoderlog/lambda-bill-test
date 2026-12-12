@@ -1,0 +1,134 @@
+[
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonS3",
+  "line_item_usage_type": "DataTransfer-In-Bytes",
+  "line_item_operation": "CreateBucket",
+  "line_item_resource_id": "lwf38-cur-CHANGE-ME",
+  "line_item_usage_amount": 1.062e-07,
+  "line_item_unblended_cost": 0.0,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "None"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonS3",
+  "line_item_usage_type": "DataTransfer-In-Bytes",
+  "line_item_operation": "WriteBucketPolicy",
+  "line_item_resource_id": "lwf38-cur-CHANGE-ME",
+  "line_item_usage_amount": 7.199e-07,
+  "line_item_unblended_cost": 0.0,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "None"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-DataTransfer-Out-Bytes",
+  "line_item_operation": "WebInvoke",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 0.0003998466,
+  "line_item_unblended_cost": 0.0,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "None"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonS3",
+  "line_item_usage_type": "Requests-Tier1",
+  "line_item_operation": "CreateBucket",
+  "line_item_resource_id": "lwf38-cur-CHANGE-ME",
+  "line_item_usage_amount": 1.0,
+  "line_item_unblended_cost": 5e-06,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "us-east-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonS3",
+  "line_item_usage_type": "Requests-Tier1",
+  "line_item_operation": "PutObject",
+  "line_item_resource_id": "lwf38-cur-CHANGE-ME",
+  "line_item_usage_amount": 1.0,
+  "line_item_unblended_cost": 5e-06,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "us-east-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonS3",
+  "line_item_usage_type": "Requests-Tier1",
+  "line_item_operation": "WriteBucketPolicy",
+  "line_item_resource_id": "lwf38-cur-CHANGE-ME",
+  "line_item_usage_amount": 1.0,
+  "line_item_unblended_cost": 5e-06,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "us-east-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-Lambda-Web-Request-ARM",
+  "line_item_operation": "WebInvoke",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 302.0,
+  "line_item_unblended_cost": 9.06e-05,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-Lambda-Web-Memory-GB-Second-ARM",
+  "line_item_operation": "WebInit",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 0.087390625,
+  "line_item_unblended_cost": 3.731e-07,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-Lambda-Web-Memory-GB-Second-ARM",
+  "line_item_operation": "WebInvoke",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 165.51114648,
+  "line_item_unblended_cost": 0.000706534,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-Lambda-Web-vCPU-Second-ARM",
+  "line_item_operation": "WebInit",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 0.435,
+  "line_item_unblended_cost": 1.40253e-05,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AWSLambda",
+  "line_item_usage_type": "APN1-Lambda-Web-vCPU-Second-ARM",
+  "line_item_operation": "WebInvoke",
+  "line_item_resource_id": "arn:aws:lambda:ap-northeast-1:<account>:web-function/lwf38-probe",
+  "line_item_usage_amount": 1.436,
+  "line_item_unblended_cost": 4.62997e-05,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ },
+ {
+  "line_item_usage_start_date": "2026-12-10 11:00:00",
+  "line_item_product_code": "AmazonCloudWatch",
+  "line_item_usage_type": "APN1-VendedLog-Bytes",
+  "line_item_operation": "PutLogEvents",
+  "line_item_resource_id": "arn:aws:logs:ap-northeast-1:<account>:log-group:/aws/lambda/web/lwf38-probe.local",
+  "line_item_usage_amount": 1.211e-05,
+  "line_item_unblended_cost": 0.0,
+  "line_item_line_item_type": "Usage",
+  "product_region_code": "ap-northeast-1"
+ }
+]

@@ -1,0 +1,334 @@
+{
+ "kind": "runs",
+ "at": "2026-12-10T18:13:54.808Z",
+ "region": "us-east-2",
+ "prices": {
+  "web_cpu_s": 2.76944e-05,
+  "web_gb_s": 3.6667e-06,
+  "web_req": 3e-07,
+  "event_gb_s": 1.33334e-05,
+  "event_req": 2.0000000000000002e-07
+ },
+ "lanes": {
+  "chat": {
+   "runs": 3,
+   "rate_per_min": 120,
+   "minutes": 10.0,
+   "A": {
+    "requests": 1173,
+    "cost_per_1k": 0.020948,
+    "cost_usd": 0.024571,
+    "billed_ms_avg": 3112.1,
+    "duration_ms_p50": 3105.8,
+    "cold_starts": 5,
+    "peak_concurrency": 8.0,
+    "max_memory_used_mb": 137.0,
+    "p50_ms": 3425.9,
+    "p95_ms": 3675.7,
+    "ttfb_p50_ms": 535.1,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1
+   },
+   "B": {
+    "requests": 1172,
+    "cost_per_1k": 0.001486,
+    "cost_usd": 0.001742,
+    "cost_per_1k_if_2gb": 0.0067,
+    "cost_per_1k_traffic_only": 0.00123,
+    "cost_cpu_usd": 0.000593,
+    "cost_memory_usd": 0.000783,
+    "cost_requests_usd": 0.000352,
+    "environments": 1,
+    "peak_concurrent_max": 9,
+    "cpu_s": 21.403,
+    "gb_s": 213.422,
+    "gb_s_in_traffic": 135.688,
+    "mem_mb_max": 232,
+    "p50_ms": 3412.2,
+    "p95_ms": 3605.5,
+    "ttfb_p50_ms": 522.2,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1,
+    "cpu_ms_per_request": 18.26,
+    "share": {
+     "cpu": 0.343,
+     "memory": 0.453,
+     "requests": 0.204
+    },
+    "memory_in_tail_share": 0.364
+   },
+   "b_over_a": 0.071,
+   "b_over_a_if_2gb": 0.32,
+   "cheaper": "B (Web)",
+   "aws_maths": {
+    "example": "LLM streaming endpoint",
+    "web_per_1k": 0.006788,
+    "event_per_1k": 0.0202,
+    "web_over_event": 0.336
+   },
+   "model_cost_usd": 0.002206,
+   "per_run": [
+    {
+     "id": "chat-1",
+     "A_per_1k": 0.020952,
+     "B_per_1k": 0.00167,
+     "B_envs": 1,
+     "A_429": 0,
+     "start": "2026-12-10T15:41:14.930Z"
+    },
+    {
+     "id": "chat-2",
+     "A_per_1k": 0.020948,
+     "B_per_1k": 0.001473,
+     "B_envs": 1,
+     "A_429": 0,
+     "start": "2026-12-10T15:57:58.191Z"
+    },
+    {
+     "id": "chat-3",
+     "A_per_1k": 0.020927,
+     "B_per_1k": 0.001486,
+     "B_envs": 1,
+     "A_429": 0,
+     "start": "2026-12-10T16:14:38.849Z"
+    }
+   ]
+  },
+  "shop": {
+   "runs": 3,
+   "rate_per_min": 1200,
+   "minutes": 10.0,
+   "A": {
+    "requests": 11693,
+    "cost_per_1k": 0.000279,
+    "cost_usd": 0.003224,
+    "billed_ms_avg": 11.9,
+    "duration_ms_p50": 6.8,
+    "cold_starts": 3,
+    "peak_concurrency": 4.0,
+    "max_memory_used_mb": 151.0,
+    "p50_ms": 334.1,
+    "p95_ms": 1199.5,
+    "ttfb_p50_ms": 331.3,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 0.997
+   },
+   "B": {
+    "requests": 11730,
+    "cost_per_1k": 0.000672,
+    "cost_usd": 0.007648,
+    "cost_per_1k_if_2gb": 0.001938,
+    "cost_per_1k_traffic_only": 0.000562,
+    "cost_cpu_usd": 0.001083,
+    "cost_memory_usd": 0.003195,
+    "cost_requests_usd": 0.003519,
+    "environments": 4,
+    "peak_concurrent_max": 2,
+    "cpu_s": 39.116,
+    "gb_s": 871.456,
+    "gb_s_in_traffic": 531.771,
+    "mem_mb_max": 411,
+    "p50_ms": 319.7,
+    "p95_ms": 1185.6,
+    "ttfb_p50_ms": 318.7,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1,
+    "cpu_ms_per_request": 3.33,
+    "share": {
+     "cpu": 0.139,
+     "memory": 0.41,
+     "requests": 0.451
+    },
+    "memory_in_tail_share": 0.39
+   },
+   "b_over_a": 2.409,
+   "b_over_a_if_2gb": 6.946,
+   "cheaper": "A (classic)",
+   "aws_maths": {
+    "example": "I/O-heavy API backend",
+    "web_per_1k": 0.001961,
+    "event_per_1k": 0.000973,
+    "web_over_event": 2.015
+   },
+   "per_run": [
+    {
+     "id": "shop-1",
+     "A_per_1k": 0.000286,
+     "B_per_1k": 0.000745,
+     "B_envs": 14,
+     "A_429": 35,
+     "start": "2026-12-10T16:31:22.393Z"
+    },
+    {
+     "id": "shop-2",
+     "A_per_1k": 0.000279,
+     "B_per_1k": 0.000672,
+     "B_envs": 4,
+     "A_429": 0,
+     "start": "2026-12-10T16:48:00.682Z"
+    },
+    {
+     "id": "shop-3",
+     "A_per_1k": 0.000273,
+     "B_per_1k": 0.00063,
+     "B_envs": 3,
+     "A_429": 0,
+     "start": "2026-12-10T17:05:25.391Z"
+    }
+   ]
+  },
+  "login": {
+   "runs": 3,
+   "rate_per_min": 1200,
+   "minutes": 10.0,
+   "A": {
+    "requests": 11729,
+    "cost_per_1k": 0.001126,
+    "cost_usd": 0.013165,
+    "billed_ms_avg": 138.9,
+    "duration_ms_p50": 137.8,
+    "cold_starts": 3,
+    "peak_concurrency": 5.0,
+    "max_memory_used_mb": 403.0,
+    "p50_ms": 426.9,
+    "p95_ms": 489.4,
+    "ttfb_p50_ms": 425.6,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1
+   },
+   "B": {
+    "requests": 11729,
+    "cost_per_1k": 0.001398,
+    "cost_usd": 0.016399,
+    "cost_per_1k_if_2gb": 0.002289,
+    "cost_per_1k_traffic_only": 0.001271,
+    "cost_cpu_usd": 0.009142,
+    "cost_memory_usd": 0.003808,
+    "cost_requests_usd": 0.003519,
+    "environments": 3,
+    "peak_concurrent_max": 3,
+    "cpu_s": 330.114,
+    "gb_s": 1038.458,
+    "gb_s_in_traffic": 612.208,
+    "mem_mb_max": 597,
+    "p50_ms": 320.6,
+    "p95_ms": 365.4,
+    "ttfb_p50_ms": 320.3,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1,
+    "cpu_ms_per_request": 28.15,
+    "share": {
+     "cpu": 0.555,
+     "memory": 0.231,
+     "requests": 0.214
+    },
+    "memory_in_tail_share": 0.41
+   },
+   "b_over_a": 1.242,
+   "b_over_a_if_2gb": 2.033,
+   "cheaper": "A (classic)",
+   "aws_maths": {
+    "example": "Authorization middleware",
+    "web_per_1k": 0.000646,
+    "event_per_1k": 0.000293,
+    "web_over_event": 2.201
+   },
+   "per_run": [
+    {
+     "id": "login-1",
+     "A_per_1k": 0.001122,
+     "B_per_1k": 0.001398,
+     "B_envs": 3,
+     "A_429": 0,
+     "start": "2026-12-10T17:23:29.239Z"
+    },
+    {
+     "id": "login-2",
+     "A_per_1k": 0.001126,
+     "B_per_1k": 0.001436,
+     "B_envs": 3,
+     "A_429": 0,
+     "start": "2026-12-10T17:40:20.278Z"
+    },
+    {
+     "id": "login-3",
+     "A_per_1k": 0.001129,
+     "B_per_1k": 0.001398,
+     "B_envs": 3,
+     "A_429": 0,
+     "start": "2026-12-10T17:56:59.072Z"
+    }
+   ]
+  },
+  "quiet": {
+   "runs": 1,
+   "rate_per_min": 0.1429,
+   "minutes": 60.0,
+   "A": {
+    "requests": 9,
+    "cost_per_1k": 0.005562,
+    "cost_usd": 5e-05,
+    "billed_ms_avg": 804.2,
+    "duration_ms_p50": 387.4,
+    "cold_starts": 9,
+    "peak_concurrency": 1.0,
+    "max_memory_used_mb": 119.0,
+    "p50_ms": 1285.8,
+    "p95_ms": 1421.5,
+    "ttfb_p50_ms": 1285.2,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1
+   },
+   "B": {
+    "requests": 9,
+    "cost_per_1k": 0.266375,
+    "cost_usd": 0.002397,
+    "cost_per_1k_if_2gb": 2.716826,
+    "cost_per_1k_traffic_only": 0.253624,
+    "cost_cpu_usd": 0.000269,
+    "cost_memory_usd": 0.002126,
+    "cost_requests_usd": 3e-06,
+    "environments": 9,
+    "peak_concurrent_max": 1,
+    "cpu_s": 9.715,
+    "gb_s": 579.711,
+    "gb_s_in_traffic": 548.412,
+    "mem_mb_max": 185,
+    "p50_ms": 918.5,
+    "p95_ms": 1078.5,
+    "ttfb_p50_ms": 918.3,
+    "errors_5xx": 0,
+    "throttled_429": 0,
+    "checks_pass": 1,
+    "cpu_ms_per_request": 1079.44,
+    "share": {
+     "cpu": 0.112,
+     "memory": 0.887,
+     "requests": 0.001
+    },
+    "memory_in_tail_share": 0.054
+   },
+   "b_over_a": 47.892,
+   "b_over_a_if_2gb": 488.462,
+   "cheaper": "A (classic)",
+   "per_run": [
+    {
+     "id": "quiet-1",
+     "A_per_1k": 0.005562,
+     "B_per_1k": 0.266375,
+     "B_envs": 9,
+     "A_429": 0,
+     "start": "2026-12-10T15:41:13.118Z"
+    }
+   ]
+  }
+ },
+ "metered_total_usd": 0.356
+}

@@ -1,0 +1,1 @@
+shop 40scsnfzdpcvnbfj.0c7.lam: 11730 requests, 2xx 11730, 429 0, 5xx 0, median 311 ms, p95 357 ms

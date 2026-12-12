@@ -1,0 +1,62 @@
+{
+ "at": "2026-12-11T01:53:03.298Z",
+ "from": "2026-12-10",
+ "to": "2026-12-12",
+ "cost_explorer": [],
+ "cur": {
+  "files": 1,
+  "folder": "lwf38/lwf38-cur/data/BILLING_PERIOD=2026-12",
+  "columns_seen": 116,
+  "rows": [
+   {
+    "resource": "/aws/lambda/web/lwf38-probe.local",
+    "usage_type": "APN1-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 1.2e-05,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-cur-CHANGE-ME",
+    "usage_type": "DataTransfer-In-Bytes",
+    "line_type": "Usage",
+    "usage": 1e-06,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-cur-CHANGE-ME",
+    "usage_type": "Requests-Tier1",
+    "line_type": "Usage",
+    "usage": 3.0,
+    "cost": 1.5e-05
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 0.0004,
+    "cost": 0.0
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 165.598537,
+    "cost": 0.000707
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-Request-ARM",
+    "line_type": "Usage",
+    "usage": 302.0,
+    "cost": 9.1e-05
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Usage",
+    "usage": 1.871,
+    "cost": 6e-05
+   }
+  ]
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "id": "chat-1",
+ "kind": "runs",
+ "lane": "chat",
+ "rep": 1,
+ "per_min": 120,
+ "minutes": 10.0,
+ "t0": 1796917274.930058,
+ "t1": 1796917878.431092,
+ "t0_utc": "2026-12-10T15:41:14.930Z",
+ "t1_utc": "2026-12-10T15:51:18.431Z",
+ "A": {
+  "function": "lwf38-event",
+  "k6": {
+   "requests": 1173,
+   "rate_s": 1.9439,
+   "ok": 1173,
+   "throttled_429": 0,
+   "errors_5xx": 0,
+   "other_4xx": 0,
+   "no_response": 0,
+   "p50_ms": 3429.7,
+   "p95_ms": 3705.4,
+   "avg_ms": 3459.6,
+   "max_ms": 6021.7,
+   "ttfb_p50_ms": 541.8,
+   "ttfb_p95_ms": 570.4,
+   "checks_pass": 1,
+   "dropped": 0,
+   "chat_tokens_avg": 60
+  },
+  "meter": {
+   "function": "lwf38-event",
+   "requests": 1173,
+   "billed_ms": 3651363,
+   "memory_mb": 512.0,
+   "gb_s": 1825.681,
+   "cold_starts": 7,
+   "init_ms_avg": 358.6,
+   "duration_ms_p50": 3105.8,
+   "duration_ms_p95": 3121.9,
+   "billed_ms_avg": 3112.8,
+   "max_memory_used_mb": 136.0,
+   "cost_usd": 0.024577,
+   "cost_per_1k": 0.020952,
+   "cost_requests_usd": 0.000235,
+   "cost_duration_usd": 0.024343,
+   "peak_concurrency": 8.0,
+   "throttles": 0.0,
+   "k6_vs_logs": 1.0
+  }
+ },
+ "B": {
+  "function": "lwf38-web",
+  "k6": {
+   "requests": 1173,
+   "rate_s": 1.9439,
+   "ok": 1173,
+   "throttled_429": 0,
+   "errors_5xx": 0,
+   "other_4xx": 0,
+   "no_response": 0,
+   "p50_ms": 3411.0,
+   "p95_ms": 3516.9,
+   "avg_ms": 3419.3,
+   "max_ms": 5188.2,
+   "ttfb_p50_ms": 523.5,
+   "ttfb_p95_ms": 563.2,
+   "checks_pass": 1,
+   "dropped": 0,
+   "chat_tokens_avg": 60
+  },
+  "meter": {
+   "function": "lwf38-web",
+   "requests": 1173,
+   "environments": 1,
+   "still_up": 0,
+   "peak_concurrent_max": 8,
+   "peak_concurrent_median": 8,
+   "cpu_s": 31.133,
+   "gb_s": 203.101,
+   "gb_s_in_traffic": 137.489,
+   "gb_s_if_2gb": 1770.0,
+   "mem_mb_max": 235,
+   "cost_usd": 0.001959,
+   "cost_per_1k": 0.00167,
+   "cost_requests_usd": 0.000352,
+   "cost_cpu_usd": 0.000862,
+   "cost_memory_usd": 0.000745,
+   "cost_usd_if_2gb": 0.007704,
+   "cost_per_1k_if_2gb": 0.006568,
+   "cost_usd_traffic_only": 0.001718,
+   "cost_per_1k_traffic_only": 0.001465,
+   "cpu_share_of_request_time": null,
+   "envs": [
+    {
+     "env": "c24af05f",
+     "start": "2026-12-10T15:41:19.350Z",
+     "end": "2026-12-10T15:56:04.378Z",
+     "life_s": 885.0,
+     "in_traffic_s": 599.1,
+     "tail_s": 285.9,
+     "spun_down": true,
+     "requests": 1173,
+     "peak_concurrent": 8,
+     "cpu_ms": 31133.0,
+     "init_cpu_ms": 394.0,
+     "mem_mb": 235,
+     "minutes": [
+      {
+       "t": "2026-12-10T15:42:19.735Z",
+       "requests": 96,
+       "conc": 7,
+       "cpu_ms": 2927.0,
+       "mem": 197
+      },
+      {
+       "t": "2026-12-10T15:43:19.737Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 3115.0,
+       "mem": 208
+      },
+      {
+       "t": "2026-12-10T15:44:19.738Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 3118.0,
+       "mem": 223
+      },
+      {
+       "t": "2026-12-10T15:45:19.739Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 3026.0,
+       "mem": 228
+      },
+      {
+       "t": "2026-12-10T15:46:19.741Z",
+       "requests": 120,
+       "conc": 8,
+       "cpu_ms": 3123.0,
+       "mem": 228
+      },
+      {
+       "t": "2026-12-10T15:47:19.742Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 2974.0,
+       "mem": 228
+      },
+      {
+       "t": "2026-12-10T15:48:19.744Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 2941.0,
+       "mem": 230
+      },
+      {
+       "t": "2026-12-10T15:49:19.745Z",
+       "requests": 120,
+       "conc": 7,
+       "cpu_ms": 3093.0,
+       "mem": 233
+      },
+      {
+       "t": "2026-12-10T15:50:19.746Z",
+       "requests": 120,
+       "conc": 8,
+       "cpu_ms": 3040.0,
+       "mem": 233
+      },
+      {
+       "t": "2026-12-10T15:51:19.747Z",
+       "requests": 117,
+       "conc": 7,
+       "cpu_ms": 2855.0,
+       "mem": 234
+      },
+      {
+       "t": "2026-12-10T15:52:19.748Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 104.0,
+       "mem": 234
+      },
+      {
+       "t": "2026-12-10T15:53:19.750Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 107.0,
+       "mem": 234
+      },
+      {
+       "t": "2026-12-10T15:54:19.752Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 112.0,
+       "mem": 234
+      },
+      {
+       "t": "2026-12-10T15:55:19.752Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 110.0,
+       "mem": 234
+      },
+      {
+       "t": "2026-12-10T15:56:04.348Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 82.0,
+       "mem": 235
+      }
+     ]
+    }
+   ],
+   "k6_vs_logs": 1.0
+  }
+ },
+ "tend": 1796918270.481848,
+ "tend_utc": "2026-12-10T15:57:50.481Z",
+ "b_still_up": 0,
+ "model": {
+  "meter": {
+   "function": "lwf38-model",
+   "requests": 2346,
+   "environments": 1,
+   "still_up": 0,
+   "peak_concurrent_max": 15,
+   "peak_concurrent_median": 15,
+   "cpu_s": 30.868,
+   "gb_s": 176.57,
+   "gb_s_in_traffic": 113.388,
+   "gb_s_if_2gb": 1864.0,
+   "mem_mb_max": 194,
+   "cost_usd": 0.002206,
+   "cost_per_1k": 0.00094,
+   "cost_requests_usd": 0.000704,
+   "cost_cpu_usd": 0.000855,
+   "cost_memory_usd": 0.000647,
+   "cost_usd_if_2gb": 0.008393,
+   "cost_per_1k_if_2gb": 0.003578,
+   "cost_usd_traffic_only": 0.001974,
+   "cost_per_1k_traffic_only": 0.000842,
+   "cpu_share_of_request_time": null,
+   "envs": [
+    {
+     "env": "3b7ecca1",
+     "start": "2026-12-10T15:41:19.968Z",
+     "end": "2026-12-10T15:56:51.984Z",
+     "life_s": 932.0,
+     "in_traffic_s": 598.5,
+     "tail_s": 333.6,
+     "spun_down": true,
+     "requests": 2346,
+     "peak_concurrent": 15,
+     "cpu_ms": 30868.0,
+     "init_cpu_ms": 188.0,
+     "mem_mb": 194,
+     "minutes": [
+      {
+       "t": "2026-12-10T15:42:20.173Z",
+       "requests": 192,
+       "conc": 14,
+       "cpu_ms": 2884.0,
+       "mem": 179
+      },
+      {
+       "t": "2026-12-10T15:43:20.174Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 3177.0,
+       "mem": 185
+      },
+      {
+       "t": "2026-12-10T15:44:20.174Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 3049.0,
+       "mem": 192
+      },
+      {
+       "t": "2026-12-10T15:45:20.175Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 3117.0,
+       "mem": 193
+      },
+      {
+       "t": "2026-12-10T15:46:20.175Z",
+       "requests": 240,
+       "conc": 15,
+       "cpu_ms": 3078.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:47:20.176Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 2989.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:48:20.177Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 2944.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:49:20.178Z",
+       "requests": 240,
+       "conc": 14,
+       "cpu_ms": 2970.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:50:20.179Z",
+       "requests": 240,
+       "conc": 15,
+       "cpu_ms": 3023.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:51:20.180Z",
+       "requests": 234,
+       "conc": 14,
+       "cpu_ms": 2834.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:52:20.181Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 123.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:53:20.182Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 103.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:54:20.182Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 108.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:55:20.183Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 104.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:56:20.184Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 110.0,
+       "mem": 194
+      },
+      {
+       "t": "2026-12-10T15:56:51.960Z",
+       "requests": 0,
+       "conc": 0,
+       "cpu_ms": 56.0,
+       "mem": 194
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "metered_at": "2026-12-10T15:57:56.961Z"
+}

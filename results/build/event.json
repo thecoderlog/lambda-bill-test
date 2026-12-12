@@ -1,0 +1,40 @@
+{
+ "side": "event",
+ "rounds": [
+  {
+   "round": 1,
+   "wall_s": 106.3,
+   "turns": 13,
+   "list_usd": 0.5920244,
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 38627,
+    "cache_read_input_tokens": 402862,
+    "output_tokens": 10117,
+    "output_tokens_details": {
+     "thinking_tokens": 4245
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 38627,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "passed": true,
+   "failed": [],
+   "zip_sha256": "c64e6e2e3d785b4c0865293627e01ae154f49a5b833c0f559210d5817e20576c",
+   "checks": "22/22"
+  }
+ ],
+ "session": "a60aa5e9-62c2-4cf5-85fb-f30b525a1315",
+ "folder": "/private/tmp/w38/build/event",
+ "passed": true
+}

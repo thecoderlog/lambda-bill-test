@@ -1,0 +1,100 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "LambdaFunctionsInOhio",
+      "Effect": "Allow",
+      "Action": "lambda:*",
+      "Resource": [
+        "arn:aws:lambda:us-east-2:ACCOUNT:function:lwf38-*",
+        "arn:aws:lambda:us-east-2:ACCOUNT:web-function/lwf38-*",
+        "arn:aws:lambda:us-east-2:ACCOUNT:web-function/lwf38-*/*"
+      ],
+      "Condition": {"StringEquals": {"aws:RequestedRegion": "us-east-2"}}
+    },
+    {
+      "Sid": "LambdaReadInOhio",
+      "Effect": "Allow",
+      "Action": ["lambda:Get*", "lambda:List*"],
+      "Resource": "*",
+      "Condition": {"StringEquals": {"aws:RequestedRegion": "us-east-2"}}
+    },
+    {
+      "Sid": "PassTheFunctionRole",
+      "Effect": "Allow",
+      "Action": ["iam:PassRole", "iam:GetRole"],
+      "Resource": "arn:aws:iam::ACCOUNT:role/lwf38-fn-role"
+    },
+    {
+      "Sid": "ShopTableInOhio",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:CreateTable", "dynamodb:DeleteTable", "dynamodb:DescribeTable", "dynamodb:TagResource",
+        "dynamodb:ListTagsOfResource", "dynamodb:BatchWriteItem", "dynamodb:PutItem", "dynamodb:GetItem",
+        "dynamodb:UpdateItem", "dynamodb:DeleteItem", "dynamodb:Query", "dynamodb:Scan", "dynamodb:ConditionCheckItem"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*",
+        "arn:aws:dynamodb:us-east-2:ACCOUNT:table/lwf38-*/index/*"
+      ],
+      "Condition": {"StringEquals": {"aws:RequestedRegion": "us-east-2"}}
+    },
+    {
+      "Sid": "LogsOfTheTestInOhio",
+      "Effect": "Allow",
+      "Action": [
+        "logs:CreateLogGroup", "logs:PutRetentionPolicy", "logs:DeleteLogGroup", "logs:DescribeLogStreams",
+        "logs:FilterLogEvents", "logs:GetLogEvents", "logs:StartQuery", "logs:TagResource", "logs:TagLogGroup",
+        "logs:ListTagsForResource", "logs:ListTagsLogGroup"
+      ],
+      "Resource": [
+        "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/lwf38-*",
+        "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/lwf38-*:*",
+        "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/web/lwf38-*",
+        "arn:aws:logs:us-east-2:ACCOUNT:log-group:/aws/lambda/web/lwf38-*:*"
+      ]
+    },
+    {
+      "Sid": "LogsReadAnywhereInOhio",
+      "Effect": "Allow",
+      "Action": ["logs:DescribeLogGroups", "logs:GetQueryResults", "logs:StopQuery", "logs:DescribeQueries"],
+      "Resource": "*",
+      "Condition": {"StringEquals": {"aws:RequestedRegion": "us-east-2"}}
+    },
+    {
+      "Sid": "CodeBucket",
+      "Effect": "Allow",
+      "Action": [
+        "s3:CreateBucket", "s3:DeleteBucket", "s3:PutBucketVersioning", "s3:GetBucketVersioning",
+        "s3:PutBucketPolicy", "s3:GetBucketPolicy", "s3:DeleteBucketPolicy", "s3:PutBucketTagging",
+        "s3:GetBucketTagging", "s3:PutBucketPublicAccessBlock", "s3:GetBucketPublicAccessBlock",
+        "s3:GetBucketLocation", "s3:ListBucket", "s3:ListBucketVersions", "s3:PutObject", "s3:GetObject",
+        "s3:GetObjectVersion", "s3:DeleteObject", "s3:DeleteObjectVersion"
+      ],
+      "Resource": ["arn:aws:s3:::lwf38-code-*", "arn:aws:s3:::lwf38-code-*/*"]
+    },
+    {
+      "Sid": "ReadTheCostExport",
+      "Effect": "Allow",
+      "Action": ["s3:ListBucket", "s3:GetObject", "s3:GetBucketLocation"],
+      "Resource": ["arn:aws:s3:::lwf38-cur-*", "arn:aws:s3:::lwf38-cur-*/*"]
+    },
+    {
+      "Sid": "ReadOnlyLookups",
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListAllMyBuckets", "cloudwatch:GetMetricData", "cloudwatch:GetMetricStatistics", "cloudwatch:ListMetrics",
+        "servicequotas:GetServiceQuota", "servicequotas:ListServiceQuotas", "servicequotas:GetAWSDefaultServiceQuota",
+        "ce:GetCostAndUsage", "ce:GetDimensionValues", "sts:GetCallerIdentity", "iam:GetUser"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "NeverDeleteTheCostExport",
+      "Effect": "Deny",
+      "Action": ["s3:DeleteBucket", "s3:DeleteObject", "s3:DeleteObjectVersion", "s3:PutBucketPolicy",
+                 "s3:DeleteBucketPolicy", "s3:PutObject"],
+      "Resource": ["arn:aws:s3:::lwf38-cur-*", "arn:aws:s3:::lwf38-cur-*/*"]
+    }
+  ]
+}

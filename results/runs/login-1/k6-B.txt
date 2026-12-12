@@ -1,0 +1,1 @@
+login 40scsnfzdpcvnbfj.0c7.lam: 11729 requests, 2xx 10584, 429 0, 5xx 0, median 322 ms, p95 365 ms

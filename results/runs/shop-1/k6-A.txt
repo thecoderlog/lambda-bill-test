@@ -1,0 +1,1 @@
+shop nnivqgxpyeri4pgcp2pz6sej: 11728 requests, 2xx 11693, 429 35, 5xx 0, median 309 ms, p95 647 ms

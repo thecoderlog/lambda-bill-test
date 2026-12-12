@@ -1,0 +1,1 @@
+chat 40scsnfzdpcvnbfj.0c7.lam: 1173 requests, 2xx 1173, 429 0, 5xx 0, median 3411 ms, p95 3517 ms

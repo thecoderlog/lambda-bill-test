@@ -1,0 +1,379 @@
+{
+ "at": "2026-12-11T02:24:42.352Z",
+ "from": "2026-12-10",
+ "to": "2026-12-12",
+ "cost_explorer": [
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-DataTransfer-Out-Bytes",
+   "usage": 0.0463835764,
+   "unit": "GB",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-Lambda-GB-Second-ARM",
+   "usage": 8822.689,
+   "unit": "Lambda-GB-Second",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-Lambda-Web-Memory-GB-Second-ARM",
+   "usage": 8304.3368515613,
+   "unit": "GB-Seconds",
+   "cost": -0.0,
+   "net": -0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-Lambda-Web-Request-ARM",
+   "usage": 86304.0,
+   "unit": "Requests",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-Lambda-Web-vCPU-Second-ARM",
+   "usage": 1396.942,
+   "unit": "vCPU-Seconds",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AWS Lambda",
+   "usage_type": "USE2-Request-ARM",
+   "usage": 78795.0,
+   "unit": "Requests",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "Amazon DynamoDB",
+   "usage_type": "USE2-ReadRequestUnits",
+   "usage": 87717.5,
+   "unit": "ReadRequestUnits",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "Amazon DynamoDB",
+   "usage_type": "USE2-TimedStorage-ByteHrs",
+   "usage": 0.0001307199,
+   "unit": "GB-Month",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "Amazon DynamoDB",
+   "usage_type": "USE2-WriteRequestUnits",
+   "usage": 178653.0,
+   "unit": "WriteRequestUnits",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AmazonCloudWatch",
+   "usage_type": "USE2-CW:GMD-Metrics",
+   "usage": 26.0,
+   "unit": "Metrics",
+   "cost": 0.0,
+   "net": 0.0
+  },
+  {
+   "day": "2026-12-10",
+   "service": "AmazonCloudWatch",
+   "usage_type": "USE2-VendedLog-Bytes",
+   "usage": 0.0255294701,
+   "unit": "GB",
+   "cost": 0.0,
+   "net": 0.0
+  }
+ ],
+ "cur": {
+  "files": 1,
+  "folder": "lwf38/lwf38-cur/data/BILLING_PERIOD=2026-12",
+  "columns_seen": 116,
+  "rows": [
+   {
+    "resource": "/aws/lambda/lwf38-event",
+    "usage_type": "USE2-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 0.025226,
+    "cost": 0.0
+   },
+   {
+    "resource": "/aws/lambda/lwf38-event-quiet",
+    "usage_type": "USE2-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 7e-06,
+    "cost": 0.0
+   },
+   {
+    "resource": "/aws/lambda/web/lwf38-model.local",
+    "usage_type": "USE2-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 4.5e-05,
+    "cost": 0.0
+   },
+   {
+    "resource": "/aws/lambda/web/lwf38-probe.local",
+    "usage_type": "APN1-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 1.2e-05,
+    "cost": 0.0
+   },
+   {
+    "resource": "/aws/lambda/web/lwf38-web-quiet.local",
+    "usage_type": "USE2-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 4.2e-05,
+    "cost": 0.0
+   },
+   {
+    "resource": "/aws/lambda/web/lwf38-web.local",
+    "usage_type": "USE2-VendedLog-Bytes",
+    "line_type": "Usage",
+    "usage": 0.00021,
+    "cost": 0.0
+   },
+   {
+    "resource": "None",
+    "usage_type": "USE2-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Credit",
+    "usage": 0.0,
+    "cost": -0.03045
+   },
+   {
+    "resource": "None",
+    "usage_type": "USE2-Lambda-Web-Request-ARM",
+    "line_type": "Credit",
+    "usage": 0.0,
+    "cost": -0.025891
+   },
+   {
+    "resource": "None",
+    "usage_type": "USE2-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Credit",
+    "usage": 0.0,
+    "cost": -0.038687
+   },
+   {
+    "resource": "lwf38-code-782657",
+    "usage_type": "USE2-DataTransfer-In-Bytes",
+    "line_type": "Usage",
+    "usage": 0.013922,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-code-782657",
+    "usage_type": "USE2-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 0.0,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-code-782657",
+    "usage_type": "USE2-Requests-Tier1",
+    "line_type": "Usage",
+    "usage": 11.0,
+    "cost": 5.5e-05
+   },
+   {
+    "resource": "lwf38-code-782657",
+    "usage_type": "USE2-Requests-Tier2",
+    "line_type": "Usage",
+    "usage": 22.0,
+    "cost": 9e-06
+   },
+   {
+    "resource": "lwf38-cur-CHANGE-ME",
+    "usage_type": "DataTransfer-In-Bytes",
+    "line_type": "Usage",
+    "usage": 1e-06,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-cur-CHANGE-ME",
+    "usage_type": "Requests-Tier1",
+    "line_type": "Usage",
+    "usage": 9.0,
+    "cost": 4.5e-05
+   },
+   {
+    "resource": "lwf38-event",
+    "usage_type": "USE2-Lambda-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 8818.752,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-event",
+    "usage_type": "USE2-Request-ARM",
+    "line_type": "Usage",
+    "usage": 78784.0,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-event-quiet",
+    "usage_type": "USE2-Lambda-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 3.937,
+    "cost": 0.0
+   },
+   {
+    "resource": "lwf38-event-quiet",
+    "usage_type": "USE2-Request-ARM",
+    "line_type": "Usage",
+    "usage": 11.0,
+    "cost": 0.0
+   },
+   {
+    "resource": "table/lwf38-shop",
+    "usage_type": "USE2-ReadRequestUnits",
+    "line_type": "Usage",
+    "usage": 87717.5,
+    "cost": 0.010965
+   },
+   {
+    "resource": "table/lwf38-shop",
+    "usage_type": "USE2-TimedStorage-ByteHrs",
+    "line_type": "Usage",
+    "usage": 0.000131,
+    "cost": 0.0
+   },
+   {
+    "resource": "table/lwf38-shop",
+    "usage_type": "USE2-WriteRequestUnits",
+    "line_type": "Usage",
+    "usage": 178653.0,
+    "cost": 0.111658
+   },
+   {
+    "resource": "web-function/lwf38-model",
+    "usage_type": "USE2-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 1e-06,
+    "cost": 0.0
+   },
+   {
+    "resource": "web-function/lwf38-model",
+    "usage_type": "USE2-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 801.677425,
+    "cost": 0.00294
+   },
+   {
+    "resource": "web-function/lwf38-model",
+    "usage_type": "USE2-Lambda-Web-Request-ARM",
+    "line_type": "Usage",
+    "usage": 7639.0,
+    "cost": 0.002292
+   },
+   {
+    "resource": "web-function/lwf38-model",
+    "usage_type": "USE2-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Usage",
+    "usage": 91.311,
+    "cost": 0.002529
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 0.0004,
+    "cost": 0.0
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 165.598537,
+    "cost": 0.000707
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-Request-ARM",
+    "line_type": "Usage",
+    "usage": 302.0,
+    "cost": 9.1e-05
+   },
+   {
+    "resource": "web-function/lwf38-probe",
+    "usage_type": "APN1-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Usage",
+    "usage": 1.871,
+    "cost": 6e-05
+   },
+   {
+    "resource": "web-function/lwf38-web",
+    "usage_type": "USE2-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 0.046381,
+    "cost": 0.0
+   },
+   {
+    "resource": "web-function/lwf38-web",
+    "usage_type": "USE2-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 6849.883728,
+    "cost": 0.025116
+   },
+   {
+    "resource": "web-function/lwf38-web",
+    "usage_type": "USE2-Lambda-Web-Request-ARM",
+    "line_type": "Usage",
+    "usage": 78654.0,
+    "cost": 0.023596
+   },
+   {
+    "resource": "web-function/lwf38-web",
+    "usage_type": "USE2-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Usage",
+    "usage": 1295.129,
+    "cost": 0.035868
+   },
+   {
+    "resource": "web-function/lwf38-web-quiet",
+    "usage_type": "USE2-DataTransfer-Out-Bytes",
+    "line_type": "Usage",
+    "usage": 1e-06,
+    "cost": 0.0
+   },
+   {
+    "resource": "web-function/lwf38-web-quiet",
+    "usage_type": "USE2-Lambda-Web-Memory-GB-Second-ARM",
+    "line_type": "Usage",
+    "usage": 652.775699,
+    "cost": 0.002394
+   },
+   {
+    "resource": "web-function/lwf38-web-quiet",
+    "usage_type": "USE2-Lambda-Web-Request-ARM",
+    "line_type": "Usage",
+    "usage": 11.0,
+    "cost": 3e-06
+   },
+   {
+    "resource": "web-function/lwf38-web-quiet",
+    "usage_type": "USE2-Lambda-Web-vCPU-Second-ARM",
+    "line_type": "Usage",
+    "usage": 10.502,
+    "cost": 0.000291
+   }
+  ]
+ }
+}

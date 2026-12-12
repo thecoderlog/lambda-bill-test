@@ -1,0 +1,23 @@
+{
+  "name": "shop-chat-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shop and chat API for AWS Lambda Web Functions",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1188.0",
+    "@aws-sdk/lib-dynamodb": "^3.1188.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/util-dynamodb": "^3.996.10"
+  }
+}
